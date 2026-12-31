@@ -1,18 +1,9 @@
 # 8通道同步电压采集模块
 
-## [1 DAQ08SV16-W-V1.0](DAQ08SV16-W-V1.0.md)
+~~~{toctree}
+:maxdepth: 1
 
-## [2 DAQ08SV16-U-V1.0](DAQ08SV16-U-V1.0.md)
-
-# 16通道同步电压采集模块
-
-
-
-
-
-
-
-
-
-
+DAQ08SV16-W-V1.0
+DAQ08SV16-U-V1.0
+~~~
 

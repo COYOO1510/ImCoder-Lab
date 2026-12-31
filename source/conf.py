@@ -19,9 +19,6 @@ extensions = ['myst_parser', 'sphinx_rtd_theme']
 templates_path = ['_templates']
 exclude_patterns = []
 
-collapse_navigation = False
-navigation_depth = 2
-
 language = 'zh_CN'
 
 # 支持 markdown 文件
@@ -40,6 +37,8 @@ html_static_path = ['_static']
 html_theme_options = {
     'logo_only': True,
     'style_nav_header_background': '#101216',
+    'collapse_navigation': False,
+    'navigation_depth': 4,
 }
 html_logo = '_static/images/imcoder-lab.svg'
 html_favicon = '_static/images/imcoder.svg'
