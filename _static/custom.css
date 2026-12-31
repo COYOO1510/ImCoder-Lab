@@ -1,0 +1,78 @@
+/* ==========================================
+   ReadDocs 自定义样式
+   ========================================== */
+
+/* --- 品牌与导航 --- */
+.wy-nav-side {
+    background: #22252a;
+}
+
+.wy-side-nav-search {
+    padding: 16px 22px 22px;
+}
+
+.wy-side-nav-search > a {
+    display: block;
+    margin-bottom: 12px;
+    padding: 0;
+}
+
+.wy-side-nav-search > a img.logo {
+    width: 100%;
+    padding: 0;
+}
+
+.wy-side-nav-search input[type="text"] {
+    padding: 9px 14px;
+    border: 1px solid #46494f;
+    border-radius: 8px;
+    background: #22252a;
+    box-shadow: none;
+    color: #fff;
+}
+
+.wy-side-nav-search input::placeholder {
+    color: #c5c7ca;
+}
+
+.wy-side-nav-search input:focus {
+    border-color: #ff570e;
+    box-shadow: 0 0 0 2px rgba(255, 87, 14, .2);
+}
+
+.wy-menu-vertical p.caption,
+.wy-nav-top i {
+    color: #ff570e;
+}
+
+.wy-nav-top a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 26px;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.wy-nav-top a::before {
+    content: "";
+    display: inline-block;
+    width: 36px;
+    height: 36px;
+    margin-right: 6px;
+    background: url("images/imcoder.svg") center / contain no-repeat;
+}
+
+/* --- 图片居中 --- */
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- 表格居中、占满内容区宽度 --- */
+table.docutils {
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}

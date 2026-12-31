@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+  <title>ImCoder Lab · 始于想象，成于构建</title>
+  <rect width="600" height="300" rx="14" fill="#101216"/>
+  <g transform="translate(228 24) scale(.72)">
+    <circle cx="18" cy="18" r="18" fill="#ff570e"/>
+    <path d="M18 53v59a15 15 0 0 0 30 0V91a36 36 0 0 1 72 0v36
+             M120 91a36 36 0 0 1 72 0v36"
+          fill="none" stroke="white" stroke-width="20" stroke-linecap="round"/>
+  </g>
+  <g fill="white" text-anchor="middle" font-weight="bold">
+    <text x="300" y="202" font-family="Century Gothic, Arial, sans-serif" font-size="78"
+          letter-spacing="-2" textLength="458" lengthAdjust="spacingAndGlyphs">ImCoder Lab</text>
+    <text x="300" y="265" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="29"
+          letter-spacing="7">始于想象　成于构建</text>
+  </g>
+</svg>
