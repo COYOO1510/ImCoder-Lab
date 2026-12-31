@@ -4,9 +4,9 @@
 
 实验室注重软硬件协同设计，研究方向涵盖数据采集与信号处理、智能感知、机器人及人机交互等领域。
 
-~~~{image} _static/images/image-feeb91543b.png
+~~~{image} _static/images/imcoder-lab.svg
 :align: center
 :width: 100%
-:alt: image
+:alt: imcoder-lab
 ~~~
 
