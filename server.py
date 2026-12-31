@@ -1,13 +1,30 @@
-"""本机预览只提供受密码保护的静态导出目录。"""
+"""在本机预览公开的 Sphinx 文档。"""
+import sys
+import webbrowser
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from tool.access.preview import preview
 
-if __name__ == '__main__':
+
+class PreviewHandler(SimpleHTTPRequestHandler):
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+
+
+def main():
+    root = Path(__file__).resolve().parent / "build" / "html"
+    if not (root / "index.html").is_file():
+        raise SystemExit("请先运行 make.bat html 生成文档。")
+    url = "http://127.0.0.1:8000/"
+    with ThreadingHTTPServer(("127.0.0.1", 8000), PreviewHandler) as server:
+        print(f"本机预览 {url} · 按 Ctrl+C 停止")
+        if "--open" in sys.argv:
+            webbrowser.open(url)
+        server.serve_forever()
+
+
+if __name__ == "__main__":
     try:
-        with preview(Path(__file__).resolve().parent,8000) as server:
-            print("站点地址 http://127.0.0.1:8000/ · 按 Ctrl+C 退出")
-            server.serve_forever()
-    except (ValueError,OSError) as exc:
-        raise SystemExit(str(exc))
+        main()
     except KeyboardInterrupt:
         pass
