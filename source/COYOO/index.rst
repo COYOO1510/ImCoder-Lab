@@ -1,4 +1,4 @@
-ImCoder Lab产品
+采集卡
 ===============
 
 .. toctree::

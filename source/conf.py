@@ -36,8 +36,13 @@ source_suffix = {
 html_theme = 'sphinx_rtd_theme'
 html_static_path = ['_static']
 
-# 网站 Logo（显示在侧边栏顶部）
-html_logo = '_static/images/logo.png'
+# 侧栏与移动端导航
+html_theme_options = {
+    'logo_only': True,
+    'style_nav_header_background': '#101216',
+}
+html_logo = '_static/images/imcoder-lab.svg'
+html_favicon = '_static/images/imcoder.svg'
 
 # 加载自定义 CSS
 html_css_files = [

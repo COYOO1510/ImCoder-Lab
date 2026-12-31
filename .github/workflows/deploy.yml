@@ -11,6 +11,20 @@ jobs:
     permissions:
       contents: write
     steps:
+      - name: 检查源码权限和访问密码
+        env:
+          PRIVATE_SOURCE: ${{ github.event.repository.private }}
+          SITE_PASSWORD: ${{ secrets.READDOCS_PASSWORD }}
+        run: |
+          if [ "$PRIVATE_SOURCE" != "true" ]; then
+            echo "::error::源码仓库仍公开，请改为私有或使用独立的私有源码仓库。"
+            exit 1
+          fi
+          if [ -z "$SITE_PASSWORD" ]; then
+            echo "::error::请设置 Actions Secret READDOCS_PASSWORD。"
+            exit 1
+          fi
+
       - name: 检出代码
         uses: actions/checkout@v4
 
@@ -20,14 +34,19 @@ jobs:
           python-version: '3.11'
 
       - name: 安装依赖
-        run: pip install sphinx myst-parser sphinx-rtd-theme
+        run: pip install sphinx myst-parser sphinx-rtd-theme -r tool/access/requirements.txt
 
       - name: 构建文档
         run: sphinx-build -M html source build
+
+      - name: 加密正文、检索索引和静态资源
+        env:
+          READDOCS_PASSWORD: ${{ secrets.READDOCS_PASSWORD }}
+        run: python tool/access/lock.py
 
       - name: 部署到 GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./build/html
+          publish_dir: ./build/protected
           force_orphan: true

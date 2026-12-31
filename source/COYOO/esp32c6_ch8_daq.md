@@ -4,7 +4,11 @@ orphan: true
 
 # ESP32C6_CH8_DAQ_V1.0
 
-![ESP32C6_CH8_DAQ_V1.0](../_static/images/ESP32C6_CH8_DAQ_V1.0.png)
+~~~{image} ../_static/images/ESP32C6_CH8_DAQ_V1.0.png
+:align: center
+:width: 80%
+:alt: ESP32C6_CH8_DAQ_V1.0
+~~~
 
 <div align="center">8 CH ｜ 16 bit ｜ 200 kSPS/CH ｜ 同步采样 ｜ Wi-Fi TCP</div>
 

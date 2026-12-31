@@ -63,4 +63,4 @@ Markdown 中插入图片非常简单：
 
 效果如下：
 
-![ReadDocs Banner](_static/images/readdocs-banner.svg)
+![ImCoder Lab · 始于想象，成于构建](_static/images/imcoder-lab.svg)
