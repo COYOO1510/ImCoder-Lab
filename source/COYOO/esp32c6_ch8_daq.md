@@ -2,7 +2,7 @@
 orphan: true
 ---
 
-# ESP32C6_CH8_DAQ_V1.0
+#  DAQ08SV16-W-V1.0
 
 ~~~{image} ../_static/images/ESP32C6_CH8_DAQ_V1.0.png
 :align: center
@@ -14,7 +14,7 @@ orphan: true
 
 # 1. 产品概述
 
-> ESP32C6_CH8_DAQ_V1.0 是一款基于 ESP32-C6 的 8 通道同步数据采集卡，支持 16-bit ADC、最高 200 kSPS/CH 同步采样，并通过 Wi-Fi TCP 将采样数据实时传输至 PC。配套 Python 上位机支持实时波形显示、数据存储及后续信号分析。
+> DAQ08SV16-W-V1.0 是一款基于 ESP32-C6 的 8 通道同步数据采集卡，支持 16-bit ADC、最高 200 kSPS/CH 同步采样，并通过 Wi-Fi TCP 将采样数据实时传输至 PC。配套 Python 上位机支持实时波形显示、数据存储及后续信号分析。
 
 # 2. 核心特点
 
